@@ -12,5 +12,8 @@ When an OCI account is created, Oracle provides a tenancy. The tenancy acts as t
 4. Users and groups are managed through OCI Identity and Access Management (IAM).
 5. IAM policies determine what users and groups are allowed to do.
 
+
+Below screenshot shows homepage of tenancy created post account creation in OCI
+
 <img width="1887" height="662" alt="image" src="https://github.com/user-attachments/assets/35c4728c-11aa-4fb3-9763-d3ce98102572" />
 
