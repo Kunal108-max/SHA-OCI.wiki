@@ -33,3 +33,9 @@ Examples of cloud providers:
 3.Microsoft Azure
 
 4.Google Cloud Platform (GCP)
+
+# Features of On-Prem vs Cloud
+
+<img width="929" height="724" alt="image" src="https://github.com/user-attachments/assets/f80de06d-024b-4152-a0bc-4976c74ed1f4" />
+
+
