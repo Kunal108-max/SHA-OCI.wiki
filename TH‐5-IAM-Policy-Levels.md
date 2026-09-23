@@ -36,7 +36,7 @@ OCI Resources/services
 
 The general structure is:
 
-Allow <subject> to <verb> <resource> in <location>
+Allow 'subject' to 'verb' 'resource' in 'location'
 
 Example:
 
