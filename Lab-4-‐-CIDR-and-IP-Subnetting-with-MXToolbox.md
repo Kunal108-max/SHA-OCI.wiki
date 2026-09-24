@@ -20,12 +20,12 @@ Example:
 The remaining bits are used for host addresses.
 
 
-# Common CIDR Sizes
+ Common CIDR Sizes
 
 <img width="937" height="432" alt="image" src="https://github.com/user-attachments/assets/0ded6948-d30f-4652-bb72-008d7e42890d" />
 
 
-# What is Subnetting?
+What is Subnetting?
 
 Subnetting means dividing a larger IP network into smaller networks.
 
