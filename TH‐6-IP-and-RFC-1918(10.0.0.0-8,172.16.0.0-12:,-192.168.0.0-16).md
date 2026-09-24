@@ -1,6 +1,6 @@
 # IP Address and RFC 1918
 
-1. What is an IP Address?
+1.What is an IP Address?
 
 IP stands for Internet Protocol.
 
@@ -15,14 +15,14 @@ In cloud networking, resources such as Compute instances can have IP addresses s
 
 # Public and Private IP
 
-Public IP
+## Public IP
 
 Used for communication over the public Internet.
 
 Can be reachable from the Internet depending on routing and security configuration.
 
 
-Private IP
+## Private IP
 
 Used for communication within private networks.
 
