@@ -21,6 +21,8 @@ All oci templates are imported in draw.io
 
 
 
+
+
 VCN architecture in draw.io
 
 <img width="840" height="651" alt="image" src="https://github.com/user-attachments/assets/d1c0b3fd-85d8-42f3-9ccd-d84711e4a4bc" />
