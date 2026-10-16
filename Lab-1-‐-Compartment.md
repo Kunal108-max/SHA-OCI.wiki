@@ -42,9 +42,10 @@ Step 3: Create child compartments - Compute & storage, Network
 
 <img width="1502" height="707" alt="image" src="https://github.com/user-attachments/assets/68b9483a-f839-46e6-9b2d-6541630cc5c7" />
 
-We will first create app compartment (Test) under parent root compartment.
+We will first create app compartment (Hub_compartment) under parent root compartment.
 
-<img width="1848" height="628" alt="image" src="https://github.com/user-attachments/assets/49e1332f-4561-470c-8e31-494193182e83" />
+<img width="1910" height="729" alt="image" src="https://github.com/user-attachments/assets/74412415-5b5e-4281-8b1f-ce8cca9f1a9a" />
+
 
 Now, we will click on **Test Compartment** and will create more child compartment under it.
 
