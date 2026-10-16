@@ -47,15 +47,17 @@ We will first create app compartment (Hub_compartment) under parent root compart
 <img width="1910" height="729" alt="image" src="https://github.com/user-attachments/assets/74412415-5b5e-4281-8b1f-ce8cca9f1a9a" />
 
 
-Now, we will click on **Test Compartment** and will create more child compartment under it.
+Now, we will click on **Hub_compartment** and will create more child compartment under it.
 
-<img width="1531" height="750" alt="image" src="https://github.com/user-attachments/assets/efa93119-0cfc-480f-bfb9-d7a8bef60107" />
-
-
-<img width="1577" height="786" alt="image" src="https://github.com/user-attachments/assets/4fffacbe-c713-4bdf-88aa-ae37bb0aae06" />
+<img width="1867" height="661" alt="image" src="https://github.com/user-attachments/assets/f36bf28c-0c54-41f7-89c3-9fb9c249ac96" />
 
 
-The Test compartment was successfully created with compute & storage, network services as child compartments in my OCI tenancy.
+
+<img width="1886" height="825" alt="image" src="https://github.com/user-attachments/assets/1f490cd3-15ef-4c9e-8170-0c916e8efcb4" />
+
+
+
+The Hub_compartment was successfully created with compute & storage, network services as child compartments in my OCI tenancy.
 
 Hence ,created 3 layers - Root, app ,child compartments.
 
